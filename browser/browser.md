@@ -48,7 +48,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Debian 10 stable
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:firefox-esr-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="nsurf" href="https://www.netsurf-browser.org/">NetSurf</a></dt>
   <dd>
@@ -57,7 +56,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Debian testing
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:netsurf-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="pmoon" href="http://linux.palemoon.org/download/mainline/">Pale Moon</a></dt>
   <dd>
@@ -66,7 +64,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Pale Moon
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:palemoon-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="wfox" href="https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.06.en-US.linux-x86_64.tar.bz2">Waterfox Classic</a></dt>
   <dd>
@@ -75,7 +72,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Waterfox
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:waterfox-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="wfoxc" href="https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.06.en-US.linux-x86_64.tar.bz2">Waterfox Current</a></dt>
   <dd>
@@ -84,7 +80,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Waterfox
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:waterfox-current-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
 </dl>
 
