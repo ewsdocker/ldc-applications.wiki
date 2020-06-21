@@ -17,13 +17,11 @@ __Preliminary Documentation__ - 2020-06-20
 </table>  
 
 <hr />
-<br />
 
 <a href="https://hub.docker.com/repository/docker/ewsdocker/ldc-browser"><b>ldc-browser Docker Repository</b></a>
 <br />
 <a href="https://github.com/ewsdocker/ldc-applications/tree/master/browser"><b>ldc-browser GIT Repository<b></a>
 
-<br />
 <hr />
 
 <dl>
@@ -34,7 +32,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Debian 10 unstable
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:firefox-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="firefoxq" href="http://ftp.mozilla.org/pub/firefox/releases/77.0.1/linux-x86_64/en-US/firefox-77.0.1.tar.bz2">Firefox Quantum</a></dt>
   <dd>
@@ -43,7 +40,6 @@ __Preliminary Documentation__ - 2020-06-20
    Package source: Firefox
    <br />
    Docker pull: <b>docker pull ewsdocker/ldc-browser:ffquantum-0.1.0-b2</b>
-   <br>&nbsp;<br />
   </dd>
  <dt><a name="firefoxe" href="https://packages.debian.org/buster/firefox-esr">Firefox-esr</a></dt>
   <dd>
