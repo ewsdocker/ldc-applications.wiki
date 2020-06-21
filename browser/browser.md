@@ -1,8 +1,10 @@
 
 __Preliminary Documentation__ - 2020-06-20
-____  
-__[ldc-browser]("https://github.com/ewsdocker/ldc-applications/wiki/browser#appsbrowser"): The LDC (Linux Docker Container) Web Browser project.__  
-____  
+
+<b><a name="appsbrowser">ldc-browser</a>: The LDC (Linux Docker Container) Web Browser project.</b>  
+
+<hr />
+<br />  
 
 <table>
  <thead>
